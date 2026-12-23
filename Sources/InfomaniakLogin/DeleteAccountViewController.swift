@@ -87,11 +87,11 @@ public class DeleteAccountViewController: UIViewController {
         }
         navigationController?.navigationBar.standardAppearance = navigationAppearance
 
-        let backButton = UIBarButtonItem(barButtonSystemItem: .stop, target: self, action: #selector(close))
+        let closeButton = UIBarButtonItem(barButtonSystemItem: .close, target: self, action: #selector(close))
         if let navBarButtonColor = navBarButtonColor {
-            backButton.tintColor = navBarButtonColor
+            closeButton.tintColor = navBarButtonColor
         }
-        navigationItem.leftBarButtonItem = backButton
+        navigationItem.leftBarButtonItem = closeButton
     }
 
     private func setupProgressView() {
